@@ -580,6 +580,40 @@
           yesNoPouzite = [];
           aktualniSadaNazev.textContent = "🎲 Mix ze všech sad";
         }
+        function nactiMixTema(tema) {
+          // MIX sekce: náhodné otázky ze všech sad daného tématu
+          var pool = [], bezNapovedy = false;
+          SADY.forEach(function (sada) {
+            if ((sada.tema || "Ostatní") !== tema) return;
+            if (sadaBezNapovedy(sada)) bezNapovedy = true;
+            if (sada.zasobnik) sada.zasobnik.forEach(function (q) {
+              var kopie = Object.assign({}, q); kopie.kategorie = tema + " – " + (sada.nazev || ""); pool.push(kopie);
+            });
+            if (sada.otazky) Object.keys(sada.otazky).forEach(function (pismeno) {
+              var kopie = Object.assign({}, sada.otazky[pismeno]); kopie.kategorie = tema + " – " + (sada.nazev || ""); pool.push(kopie);
+            });
+          });
+          if (bezNapovedy && tema === "Český jazyk") {
+            var vylosovane = zamichej(pool).slice(0, LETTERS.length);
+            nastavPolicka(LETTERS.map(function (pismeno, idx) { return { pismeno: pismeno, q: vylosovane[idx] || null }; }));
+          } else {
+            var zamichane = zamichej(pool.filter(function (q) { return !sadaBezNapovedy({ tema: tema, nazev: (q.kategorie || "").split(" – ")[1] || "" }); }));
+            var vybrane = [], pouzita = {}, zbytek = [];
+            zamichane.forEach(function (q) {
+              var p = prvniPismenoOdpovedi(q.odpoved);
+              if (p && !pouzita[p] && vybrane.length < LETTERS.length) { pouzita[p] = true; vybrane.push({ pismeno: p, q: q }); }
+              else zbytek.push(q);
+            });
+            while (vybrane.length < LETTERS.length && zbytek.length) {
+              var q2 = zbytek.shift();
+              vybrane.push({ pismeno: prvniPismenoOdpovedi(q2.odpoved) || LETTERS[Math.floor(Math.random() * LETTERS.length)], q: q2 });
+            }
+            nastavPolicka(zamichej(vybrane));
+          }
+          yesNoIndex = 0;
+          yesNoPouzite = [];
+          aktualniSadaNazev.textContent = "🎲 Mix – " + tema;
+        }
         function startHry() {
           startScreen.hidden = true;
           resetGame();
@@ -600,6 +634,12 @@
             div.appendChild(h2);
             var rada = document.createElement("div");
             rada.className = "sady-rada";
+            var mixBtn = document.createElement("button");
+            mixBtn.type = "button";
+            mixBtn.className = "sada-btn mix-tema-btn";
+            mixBtn.textContent = "🎲 MIX";
+            mixBtn.addEventListener("click", function () { nactiMixTema(blok.nazev); startHry(); });
+            rada.appendChild(mixBtn);
             blok.sady.forEach(function (i) {
               var btn = document.createElement("button");
               btn.type = "button";

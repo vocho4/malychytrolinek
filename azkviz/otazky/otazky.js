@@ -22106,8 +22106,8 @@ const SADY = [
     ]
   },
   {
-    "tema": "Videohry",
-    "nazev": "Klasické videohry",
+    "tema": "Sport a videohry",
+    "nazev": "Videohry",
     "zasobnik": [
       {
         "otazka": "Poznej hru ze screenshotu. Nápověda: padající dílky skládáš do řad.",
@@ -22115,326 +22115,948 @@ const SADY = [
         "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Gtetrinet.png?width=640"
       },
       {
-        "otazka": "Poznej hru ze screenshotu. Nápověda: dvě pálky a míček, jako stolní tenis.",
+        "otazka": "Poznej hru ze screenshotu. Nápověda: dvě pálky a míček.",
         "odpoved": "Pong",
         "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Pong.svg?width=640"
       },
       {
-        "otazka": "Poznej hru ze screenshotu. Nápověda: instalatér skáče po cihlách a zachraňuje princeznu.",
+        "otazka": "Poznej hru ze screenshotu. Nápověda: instalatér skáče po cihlách.",
         "odpoved": "Super Mario Bros.",
         "obrazek": "https://en.wikipedia.org/wiki/Special:FilePath/NES_Super_Mario_Bros.png?width=640"
       },
       {
-        "otazka": "Ve které hře jí žlutý hrdina tečky v bludišti a utíká duchům?",
-        "odpoved": "Pac-Man"
+        "otazka": "Ve které hře ze 70. let odrážíš míček pálkou jako ve stolním tenise?",
+        "odpoved": "Pong"
       },
       {
-        "otazka": "Ve které hře střílíš na vesmírné vetřelce, kteří se blíží v řadách?",
+        "otazka": "Jak se jmenuje jedna z prvních videoher vůbec, z roku 1972, s dvěma pálkami a míčkem?",
+        "odpoved": "Pong"
+      },
+      {
+        "otazka": "Ve které hře střílíš na řady vesmírných vetřelců, kteří se blíží k Zemi?",
         "odpoved": "Space Invaders"
       },
       {
-        "otazka": "Jak se jmenuje hra, kde žába přeskakuje silnici a řeku?",
-        "odpoved": "Frogger"
+        "otazka": "Ve které hře jíš tečky v bludišti a utíkáš před čtyřmi duchy?",
+        "odpoved": "Pac-Man"
       },
       {
-        "otazka": "Jak se jmenuje střílečka, kde bráníš města před padajícími raketami?",
-        "odpoved": "Missile Command"
+        "otazka": "Jak se jmenuje žlutý hrdina, který v bludišti jí tečky a třešně?",
+        "odpoved": "Pac-Man"
       },
       {
-        "otazka": "Ve které hře opice hází sudy po stavebních lešeních?",
+        "otazka": "Jak se jmenuje červený duch z Pac-Mana?",
+        "odpoved": "Blinky"
+      },
+      {
+        "otazka": "Ve které hře zachraňuješ Pauline před obří opicí házející sudy?",
         "odpoved": "Donkey Kong"
       },
       {
-        "otazka": "Jak se jmenuje textová adventura z roku 1976 o jeskyni?",
-        "odpoved": "Adventure"
+        "otazka": "Jak se jmenuje instalatér, který zachraňuje princeznu Peach?",
+        "odpoved": "Mario"
       },
       {
-        "otazka": "Jak se jmenuje závodní hra z roku 1982 od Namca?",
-        "odpoved": "Pole Position"
+        "otazka": "Koho zachraňuje Mario před Bowserem?",
+        "odpoved": "Princess Peach"
       },
       {
-        "otazka": "Jak se jmenuje hra, kde had roste po snědení jídla?",
-        "odpoved": "Snake"
+        "otazka": "Jak se jmenuje zlý král Koopů, který unáší princeznu Peach?",
+        "odpoved": "Bowser"
       },
       {
-        "otazka": "Jak se jmenuje plošinovka, kde rytíř létá na pštrosovi?",
-        "odpoved": "Joust"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde kopeš tunely a nafukuješ nepřátele?",
-        "odpoved": "Dig Dug"
-      },
-      {
-        "otazka": "Ve které hře přistáváš s lunárním modulem na Měsíci?",
-        "odpoved": "Lunar Lander"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde skáčeš po barevných krychlích a přebarvuješ je?",
-        "odpoved": "Q*bert"
-      },
-      {
-        "otazka": "Ve které hře střílíš na asteroidy z trojúhelníkové lodi?",
-        "odpoved": "Asteroids"
-      },
-      {
-        "otazka": "Jak se jmenuje hra s modrým ježkem od Segy?",
-        "odpoved": "Sonic the Hedgehog"
-      },
-      {
-        "otazka": "Jak se jmenuje bojová hra z roku 1992 se známou hláškou Finish him?",
-        "odpoved": "Mortal Kombat"
-      },
-      {
-        "otazka": "Ve které hře ničíš zeď míčkem odráženým od pálky?",
-        "odpoved": "Breakout"
-      },
-      {
-        "otazka": "Jak se jmenuje střílečka z roku 1992 odehrávající se v hradě plném nacistů?",
-        "odpoved": "Wolfenstein 3D"
-      },
-      {
-        "otazka": "Jak se jmenuje vesmírná střílečka firmy Namco z roku 1979?",
-        "odpoved": "Galaxian"
+        "otazka": "Jak se jmenuje Mariův bratr v zeleném?",
+        "odpoved": "Luigi"
       },
       {
         "otazka": "Jak se jmenuje zelený dinosaurus, na kterém jezdí Mario?",
         "odpoved": "Yoshi"
       },
       {
-        "otazka": "Jak se jmenuje adventurní série s Linkem a princeznou Zeldou?",
+        "otazka": "Ve které hře skládáš padající dílky do řad, aby zmizely?",
+        "odpoved": "Tetris"
+      },
+      {
+        "otazka": "Jak se jmenuje ruská hra s padajícími kostkami z roku 1984?",
+        "odpoved": "Tetris"
+      },
+      {
+        "otazka": "Ve které hře skáčeš po cihlách, sbíráš mince a zachraňuješ princeznu?",
+        "odpoved": "Super Mario Bros."
+      },
+      {
+        "otazka": "Ve které hře jako Link zachraňuješ princeznu Zeldu?",
         "odpoved": "The Legend of Zelda"
       },
       {
-        "otazka": "Jak se jmenuje hra, kde pálkou odrážíš míček a rozbíjíš cihly, nástupce Breakoutu?",
-        "odpoved": "Arkanoid"
+        "otazka": "Jak se jmenuje hrdina v zeleném, který zachraňuje Zeldu?",
+        "odpoved": "Link"
       },
       {
-        "otazka": "Jak se jmenuje hra, kde dva dráčci chytají nepřátele do bublin?",
-        "odpoved": "Bubble Bobble"
+        "otazka": "Ve které hře běhá modrý ježek a sbírá zlaté kroužky?",
+        "odpoved": "Sonic the Hedgehog"
       },
       {
-        "otazka": "Jak se jmenuje střílečka, kde střílíš na stonožku mezi houbami?",
-        "odpoved": "Centipede"
+        "otazka": "Jak se jmenuje padouch ze Sonica, který chytá zvířátka do robotů?",
+        "odpoved": "Doctor Eggman"
       },
       {
-        "otazka": "Jak se jmenuje vesmírná střílečka z roku 1981, kde zachraňuješ lidi před mimozemšťany?",
-        "odpoved": "Defender"
-      },
-      {
-        "otazka": "Jak se jmenuje střílečka z roku 1993, kde bojuješ s démony na Marsu?",
-        "odpoved": "Doom"
-      },
-      {
-        "otazka": "Jak se jmenuje střílečka s hláškujícím hrdinou a slunečními brýlemi?",
-        "odpoved": "Duke Nukem 3D"
-      },
-      {
-        "otazka": "Jak se jmenuje motokrosová hra od Nintenda z roku 1984?",
-        "odpoved": "Excitebike"
-      },
-      {
-        "otazka": "Jak se jmenuje kooperativní hra v bludišti pro čtyři hráče z roku 1985?",
-        "odpoved": "Gauntlet"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde rytíř Arthur bojuje s duchy a démony?",
-        "odpoved": "Ghosts 'n Goblins"
-      },
-      {
-        "otazka": "Jak se jmenuje mlátička s barbary a sekerami od Segy?",
-        "odpoved": "Golden Axe"
-      },
-      {
-        "otazka": "Jak se jmenuje vesmírná střílečka od Konami s lodí Vic Viper?",
-        "odpoved": "Gradius"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde dva horolezci lezou na ledovou horu?",
-        "odpoved": "Ice Climber"
-      },
-      {
-        "otazka": "Jak se jmenuje bojová hra z roku 1984 od Jordana Mechnera?",
-        "odpoved": "Karateka"
-      },
-      {
-        "otazka": "Jak se jmenuje mlátička, kde bojuješ v chrámu o záchranu Sylvie?",
-        "odpoved": "Kung Fu Master"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde zachraňuješ malé zelenovlasé tvorečky před pádem?",
-        "odpoved": "Lemmings"
-      },
-      {
-        "otazka": "Jak se jmenuje modrý robotí hrdina od Capcomu?",
-        "odpoved": "Mega Man"
-      },
-      {
-        "otazka": "Jak se jmenuje série se Samus Aran v brnění bojující s vesmírnými piráty?",
-        "odpoved": "Metroid"
-      },
-      {
-        "otazka": "Jak se jmenuje závodní hra od Segy s červeným Ferrari?",
-        "odpoved": "Out Run"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde na kole rozvážíš noviny?",
-        "odpoved": "Paperboy"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde dobrodruh skáče přes jámy a krokodýly v džungli?",
-        "odpoved": "Pitfall!"
-      },
-      {
-        "otazka": "Jak se jmenuje plošinovka z roku 1989, kde princ zachraňuje princeznu do hodiny?",
-        "odpoved": "Prince of Persia"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde obří monstra ničí města?",
-        "odpoved": "Rampage"
-      },
-      {
-        "otazka": "Jak se jmenuje střílečka, kde letíš nad řekou a střílíš lodě a vrtulníky?",
-        "odpoved": "River Raid"
-      },
-      {
-        "otazka": "Jak se jmenuje arénová střílečka, kde zachraňuješ poslední lidskou rodinu?",
-        "odpoved": "Robotron: 2084"
-      },
-      {
-        "otazka": "Jak se jmenuje hra od Segy o ninjovi Joe Musashi?",
-        "odpoved": "Shinobi"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde stavíš a řídíš vlastní město?",
-        "odpoved": "SimCity"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde řídíš špionážní auto plné zbraní?",
-        "odpoved": "Spy Hunter"
-      },
-      {
-        "otazka": "Jak se jmenuje bojová hra s Ryuem a Kenem z roku 1991?",
+        "otazka": "Ve které bojové hře bojuje Ryu proti Kenovi?",
         "odpoved": "Street Fighter II"
       },
       {
-        "otazka": "Jak se jmenuje střílečka, kde střílíš do geometrického tunelu?",
-        "odpoved": "Tempest"
+        "otazka": "Ve které bojové hře padá hláška Finish him?",
+        "odpoved": "Mortal Kombat"
       },
       {
-        "otazka": "Jak se jmenuje výuková hra o cestě osadníků na západ Ameriky?",
-        "odpoved": "The Oregon Trail"
+        "otazka": "Ve které střílečce bojuješ s démony na Marsu?",
+        "odpoved": "Doom"
       },
       {
-        "otazka": "Jak se jmenuje hra podle filmu, kde závodí světelné motorky?",
-        "odpoved": "Tron"
+        "otazka": "Ve které střílečce utíkáš z hradu plného nacistů?",
+        "odpoved": "Wolfenstein 3D"
       },
       {
-        "otazka": "Jak se jmenuje série RPG od Richarda Garriotta o zemi Britannia?",
-        "odpoved": "Ultima"
+        "otazka": "Ve které hře musíš do hodiny zachránit princeznu před vezírem?",
+        "odpoved": "Prince of Persia"
       },
       {
-        "otazka": "Jak se jmenuje série RPG z roku 1981 odehrávající se v podzemí?",
-        "odpoved": "Wizardry"
+        "otazka": "Ve které hře zachraňuješ malé tvorečky, kteří jdou stále vpřed?",
+        "odpoved": "Lemmings"
       },
       {
-        "otazka": "Jak se jmenuje vertikální střílečka od Namca z roku 1983?",
-        "odpoved": "Xevious"
+        "otazka": "Ve které hře stavíš a řídíš vlastní město?",
+        "odpoved": "SimCity"
       },
       {
-        "otazka": "Jak se jmenuje izometrická střílečka s lodí létající nad pevností?",
-        "odpoved": "Zaxxon"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde pokládáš bomby a ničíš zdi i soupeře?",
-        "odpoved": "Bomberman"
-      },
-      {
-        "otazka": "Jak se jmenuje série, kde lovec upírů bojuje v Draculově hradě?",
-        "odpoved": "Castlevania"
-      },
-      {
-        "otazka": "Jak se jmenuje střílečka pro dva hráče s vojáky v džungli?",
-        "odpoved": "Contra"
-      },
-      {
-        "otazka": "Jak se jmenuje mlátička s bratry Billym a Jimmym?",
-        "odpoved": "Double Dragon"
-      },
-      {
-        "otazka": "Jak se jmenuje hra o žížale v superobkleku?",
-        "odpoved": "Earthworm Jim"
-      },
-      {
-        "otazka": "Jak se jmenuje slavná série RPG od Square se krystaly a chocoby?",
-        "odpoved": "Final Fantasy"
-      },
-      {
-        "otazka": "Jak se jmenuje růžový hrdina od Nintenda, který vdechuje nepřátele?",
-        "odpoved": "Kirby"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde hledáš miny v poli čísel?",
-        "odpoved": "Minesweeper"
-      },
-      {
-        "otazka": "Jak se jmenuje karetní hra pro jednoho hráče na počítači?",
-        "odpoved": "Solitaire"
-      },
-      {
-        "otazka": "Jak se jmenuje hra, kde růžoví červi bojují bazukami a granáty?",
-        "odpoved": "Worms"
-      },
-      {
-        "otazka": "Jak se jmenuje strategie, kde buduješ civilizaci od doby kamenné?",
-        "odpoved": "Age of Empires"
-      },
-      {
-        "otazka": "Jak se jmenuje strategie Sida Meiera, kde vedeš národ přes dějiny?",
+        "otazka": "Ve které strategii vedeš národ od doby kamenné do vesmíru?",
         "odpoved": "Civilization"
       },
       {
-        "otazka": "Jak se jmenuje akční RPG z roku 1996 o boji s pánem hrůzy?",
-        "odpoved": "Diablo"
+        "otazka": "Ve které hře růžoví červi bojují bazukami a granáty?",
+        "odpoved": "Worms"
       },
       {
-        "otazka": "Jak se jmenuje střílečka s Gordonem Freemanem z roku 1998?",
+        "otazka": "Ve které hře chytáš kapesní příšerky a bojuješ s nimi?",
+        "odpoved": "Pokémon"
+      },
+      {
+        "otazka": "Jak se jmenuje žlutý elektrický Pokémon, maskot série?",
+        "odpoved": "Pikachu"
+      },
+      {
+        "otazka": "Jak se jmenuje trenér Pokémonů, který cestuje s Pikachu?",
+        "odpoved": "Ash Ketchum"
+      },
+      {
+        "otazka": "Ve které hře jako Lara Croft hledáš poklady v hrobkách?",
+        "odpoved": "Tomb Raider"
+      },
+      {
+        "otazka": "Jak se jmenuje archeoložka z Tomb Raidera?",
+        "odpoved": "Lara Croft"
+      },
+      {
+        "otazka": "Ve které hororové hře bojuješ se zombíky v sídle plném pastí?",
+        "odpoved": "Resident Evil"
+      },
+      {
+        "otazka": "Ve které střílečce jsi vědec Gordon Freeman a utíkáš z laboratoře?",
         "odpoved": "Half-Life"
       },
       {
-        "otazka": "Jak se jmenuje první hra Pokémon pro Game Boy z roku 1996?",
-        "odpoved": "Pokémon Red"
+        "otazka": "Ve které strategii buduješ civilizaci a dobýváš nepřátele?",
+        "odpoved": "Age of Empires"
       },
       {
-        "otazka": "Jak se jmenuje strategie s Terrany, Zergy a Protossy?",
+        "otazka": "Ve které strategii bojují Terrani, Zergové a Protossové?",
         "odpoved": "StarCraft"
       },
       {
-        "otazka": "Jak se jmenuje strategie s lidmi a orky od Blizzardu?",
-        "odpoved": "Warcraft"
+        "otazka": "Ve které hře sestupuješ do podzemí a bojuješ s pánem hrůzy?",
+        "odpoved": "Diablo"
       },
       {
-        "otazka": "Jak se jmenuje kapesní konzole od Nintenda z roku 1989?",
-        "odpoved": "Game Boy"
+        "otazka": "Ve které hře řídíš životy virtuálních lidí a stavíš jim dům?",
+        "odpoved": "The Sims"
       },
       {
-        "otazka": "Jak se jmenuje domácí konzole z roku 1977, na které vyšel Pitfall!?",
-        "odpoved": "Atari 2600"
+        "otazka": "Ve které střílečce bojují teroristé proti speciální jednotce?",
+        "odpoved": "Counter-Strike"
       },
       {
-        "otazka": "Jak se jmenuje nejprodávanější domácí počítač osmdesátých let?",
-        "odpoved": "Commodore 64"
+        "otazka": "Ve které sérii jezdíš po městě, plníš mise a utíkáš policii?",
+        "odpoved": "Grand Theft Auto"
       },
       {
-        "otazka": "Jak se jmenuje konzole od Nintenda z roku 1983, v Japonsku Famicom?",
-        "odpoved": "Nintendo Entertainment System"
+        "otazka": "Ve které sérii stříleček bojuješ jako voják v různých válkách?",
+        "odpoved": "Call of Duty"
       },
       {
-        "otazka": "Jak se jmenuje konzole od Segy, v Evropě zvaná Mega Drive?",
-        "odpoved": "Sega Genesis"
+        "otazka": "Ve které střílečce jako Master Chief bojuješ s mimozemšťany?",
+        "odpoved": "Halo"
       },
       {
-        "otazka": "Jak se jmenuje první konzole od Sony z roku 1994?",
-        "odpoved": "PlayStation"
+        "otazka": "Jak se jmenuje hrdina v zeleném brnění ze série Halo?",
+        "odpoved": "Master Chief"
+      },
+      {
+        "otazka": "Ve které online hře hraješ za Alianci nebo Hordu v Azerothu?",
+        "odpoved": "World of Warcraft"
+      },
+      {
+        "otazka": "Ve které hře stavíš z kostek a přežíváš noc plnou monster?",
+        "odpoved": "Minecraft"
+      },
+      {
+        "otazka": "Ve které hře si hráči sami vytvářejí světy a minihry?",
+        "odpoved": "Roblox"
+      },
+      {
+        "otazka": "Ve které hře sto hráčů bojuje na ostrově a staví si krytí?",
+        "odpoved": "Fortnite"
+      },
+      {
+        "otazka": "Ve které mobilní hře prakem střílíš ptáky na prasata?",
+        "odpoved": "Angry Birds"
+      },
+      {
+        "otazka": "Ve které mobilní hře spojuješ tři stejné bonbony?",
+        "odpoved": "Candy Crush Saga"
+      },
+      {
+        "otazka": "Ve které mobilní hře stavíš vesnici a útočíš na ostatní klany?",
+        "odpoved": "Clash of Clans"
+      },
+      {
+        "otazka": "Ve které mobilní hře chytáš Pokémony v reálném světě přes telefon?",
+        "odpoved": "Pokémon GO"
+      },
+      {
+        "otazka": "Ve které hře hledáš zrádce mezi posádkou vesmírné lodi?",
+        "odpoved": "Among Us"
+      },
+      {
+        "otazka": "Ve které hře závodíš s barevnými postavičkami přes překážky?",
+        "odpoved": "Fall Guys"
+      },
+      {
+        "otazka": "Jak se jmenuje slavná série fotbalových her od EA, dnes EA Sports FC?",
+        "odpoved": "FIFA"
+      },
+      {
+        "otazka": "Ve které sérii závodíš v autech a utíkáš policii?",
+        "odpoved": "Need for Speed"
+      },
+      {
+        "otazka": "Ve které závodní sérii pro PlayStation sbíráš a řídíš auta?",
+        "odpoved": "Gran Turismo"
+      },
+      {
+        "otazka": "Ve které závodní hře jezdí Mario a kamarádi na motokárách a hází banánové slupky?",
+        "odpoved": "Mario Kart"
+      },
+      {
+        "otazka": "Ve které hře pro Wii hraješ tenis a bowling máváním ovladačem?",
+        "odpoved": "Wii Sports"
+      },
+      {
+        "otazka": "Ve které hře tančíš podle pohybů na obrazovce?",
+        "odpoved": "Just Dance"
+      },
+      {
+        "otazka": "Ve které hře hraješ na plastovou kytaru podle padajících not?",
+        "odpoved": "Guitar Hero"
+      },
+      {
+        "otazka": "Ve které hře jako zaklínač Geralt lovíš monstra za peníze?",
+        "odpoved": "The Witcher"
+      },
+      {
+        "otazka": "Jak se jmenuje zaklínač s bílými vlasy?",
+        "odpoved": "Geralt z Rivie"
+      },
+      {
+        "otazka": "Ve které hře jako Drakorozený bojuješ s draky?",
+        "odpoved": "Skyrim"
+      },
+      {
+        "otazka": "Ve které těžké hře od FromSoftware bojuješ v Mezikrají?",
+        "odpoved": "Elden Ring"
+      },
+      {
+        "otazka": "Ve které těžké hře stále umíráš a čteš nápis You Died?",
+        "odpoved": "Dark Souls"
+      },
+      {
+        "otazka": "Ve které hře jsi kovboj na Divokém západě?",
+        "odpoved": "Red Dead Redemption"
+      },
+      {
+        "otazka": "Ve které sérii jsi zabiják, který leze po střechách historických měst?",
+        "odpoved": "Assassin's Creed"
+      },
+      {
+        "otazka": "Ve které sérii stříleček přežíváš na ostrově nebo v divočině?",
+        "odpoved": "Far Cry"
+      },
+      {
+        "otazka": "Ve které hře vytváříš portály a řešíš hádanky s kostkou?",
+        "odpoved": "Portal"
+      },
+      {
+        "otazka": "Ve které hře rostliny brání dům před zombíky?",
+        "odpoved": "Plants vs. Zombies"
+      },
+      {
+        "otazka": "Ve které mobilní hře utíkáš po kolejích před policistou?",
+        "odpoved": "Subway Surfers"
+      },
+      {
+        "otazka": "Ve které mobilní hře utíkáš z chrámu s ukradenou soškou?",
+        "odpoved": "Temple Run"
+      },
+      {
+        "otazka": "Ve které mobilní hře ťukáš, aby pták proletěl mezi trubkami?",
+        "odpoved": "Flappy Bird"
+      },
+      {
+        "otazka": "Ve které hře na starých mobilech had roste po snědení jídla?",
+        "odpoved": "Snake"
+      },
+      {
+        "otazka": "Ve které hře hledáš miny podle čísel?",
+        "odpoved": "Minesweeper"
+      },
+      {
+        "otazka": "Jak se jmenuje karetní hra pro jednoho na počítači?",
+        "odpoved": "Solitaire"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde míček odrážíš pálkami a trefuješ terče?",
+        "odpoved": "Pinball"
+      },
+      {
+        "otazka": "Ve které hře střílíš na asteroidy z trojúhelníkové lodi?",
+        "odpoved": "Asteroids"
+      },
+      {
+        "otazka": "Ve které hře míčkem od pálky ničíš zeď z cihel?",
+        "odpoved": "Breakout"
+      },
+      {
+        "otazka": "Ve které hře žába přeskakuje silnici a řeku?",
+        "odpoved": "Frogger"
+      },
+      {
+        "otazka": "Ve které hře střílíš na formace vesmírných lodí, které na tebe nalétávají?",
+        "odpoved": "Galaga"
+      },
+      {
+        "otazka": "Ve které hře skáčeš po krychlích a přebarvuješ je?",
+        "odpoved": "Q*bert"
+      },
+      {
+        "otazka": "Ve které hře kopeš tunely a nafukuješ nepřátele pumpičkou?",
+        "odpoved": "Dig Dug"
+      },
+      {
+        "otazka": "Ve které hře pokládáš bomby a ničíš zdi i soupeře?",
+        "odpoved": "Bomberman"
+      },
+      {
+        "otazka": "Ve které hře růžový hrdina vdechuje nepřátele a získává jejich schopnosti?",
+        "odpoved": "Kirby"
+      },
+      {
+        "otazka": "Ve které hře modrý robot bojuje s robotími mistry?",
+        "odpoved": "Mega Man"
+      },
+      {
+        "otazka": "Ve které hře lovec upírů bojuje v Draculově hradě?",
+        "odpoved": "Castlevania"
+      },
+      {
+        "otazka": "Ve které hře dva vojáci střílí mimozemšťany v džungli?",
+        "odpoved": "Contra"
+      },
+      {
+        "otazka": "Ve které sérii RPG bojuješ s krystaly, chocoby a povoláváš bytosti?",
+        "odpoved": "Final Fantasy"
+      },
+      {
+        "otazka": "Ve které hře Sora s klíčovým mečem cestuje po světech Disney?",
+        "odpoved": "Kingdom Hearts"
+      },
+      {
+        "otazka": "Jak se jmenuje hrdina Kingdom Hearts s klíčovým mečem?",
+        "odpoved": "Sora"
+      },
+      {
+        "otazka": "Ve které hře oranžový vačnatec rozbíjí bedny a sbírá jablka?",
+        "odpoved": "Crash Bandicoot"
+      },
+      {
+        "otazka": "Ve které hře malý fialový drak zachraňuje ostatní draky?",
+        "odpoved": "Spyro"
+      },
+      {
+        "otazka": "Ve které hře hrdina bez rukou a nohou zachraňuje svůj svět?",
+        "odpoved": "Rayman"
+      },
+      {
+        "otazka": "Ve které hře lombax a robot cestují po planetách s bláznivými zbraněmi?",
+        "odpoved": "Ratchet & Clank"
+      },
+      {
+        "otazka": "Ve které hře Kratos bojuje s řeckými a severskými bohy?",
+        "odpoved": "God of War"
+      },
+      {
+        "otazka": "Jak se jmenuje bůh války ze série God of War?",
+        "odpoved": "Kratos"
+      },
+      {
+        "otazka": "Ve které hře Nathan Drake hledá ztracené poklady?",
+        "odpoved": "Uncharted"
+      },
+      {
+        "otazka": "Ve které hře Joel chrání Ellie v postapokalyptickém světě?",
+        "odpoved": "The Last of Us"
+      },
+      {
+        "otazka": "Jak se jmenuje dívka, kterou v The Last of Us chrání Joel?",
+        "odpoved": "Ellie"
+      },
+      {
+        "otazka": "Ve které hře Aloy loví robotická zvířata?",
+        "odpoved": "Horizon Zero Dawn"
+      },
+      {
+        "otazka": "Jak se jmenuje lovkyně robotů z Horizon?",
+        "odpoved": "Aloy"
+      },
+      {
+        "otazka": "Koho zachraňuje Link v sérii The Legend of Zelda?",
+        "odpoved": "Zelda"
+      },
+      {
+        "otazka": "Jak se jmenuje hlavní padouch ze Zeldy?",
+        "odpoved": "Ganon"
+      },
+      {
+        "otazka": "Jak se jmenuje růžový hrdina od Nintenda?",
+        "odpoved": "Kirby"
+      },
+      {
+        "otazka": "Jak se jmenuje lovkyně odměn ze série Metroid?",
+        "odpoved": "Samus Aran"
+      },
+      {
+        "otazka": "Ve které sérii Samus bojuje s vesmírnými piráty?",
+        "odpoved": "Metroid"
+      },
+      {
+        "otazka": "Ve které hře žiješ ve vesnici zvířecích sousedů a splácíš hypotéku?",
+        "odpoved": "Animal Crossing"
+      },
+      {
+        "otazka": "Ve které hře zdědíš farmu a pěstuješ plodiny?",
+        "odpoved": "Stardew Valley"
+      },
+      {
+        "otazka": "Ve které 2D hře těžíš, stavíš a bojuješ s bossy?",
+        "odpoved": "Terraria"
+      },
+      {
+        "otazka": "Ve které hře malý rytíř prozkoumává podzemní království hmyzu?",
+        "odpoved": "Hollow Knight"
+      },
+      {
+        "otazka": "Ve které hře dva šálky splácejí dluh ďáblovi v kresleném stylu?",
+        "odpoved": "Cuphead"
+      },
+      {
+        "otazka": "Ve které hře můžeš monstra místo zabíjení spřátelit?",
+        "odpoved": "Undertale"
+      },
+      {
+        "otazka": "Ve které hře Madeline leze na horu a překonává úzkost?",
+        "odpoved": "Celeste"
+      },
+      {
+        "otazka": "Ve které hře hraješ fotbal s auty?",
+        "odpoved": "Rocket League"
+      },
+      {
+        "otazka": "Ve které týmové střílečce hrdinové plní úkoly v týmech?",
+        "odpoved": "Overwatch"
+      },
+      {
+        "otazka": "Ve které taktické střílečce agenti používají schopnosti?",
+        "odpoved": "Valorant"
+      },
+      {
+        "otazka": "Ve které hře dva týmy ničí nepřátelskou základnu v MOBA aréně?",
+        "odpoved": "League of Legends"
+      },
+      {
+        "otazka": "Ve které MOBA hře chráníš Ancient před nepřátelským týmem?",
+        "odpoved": "Dota 2"
+      },
+      {
+        "otazka": "Ve které karetní hře hraješ karty z Warcraftu?",
+        "odpoved": "Hearthstone"
+      },
+      {
+        "otazka": "Ve které hře prozkoumáváš Teyvat a hledáš sourozence?",
+        "odpoved": "Genshin Impact"
+      },
+      {
+        "otazka": "Ve které mobilní hře bojují hrdinové v krátkých arénách?",
+        "odpoved": "Brawl Stars"
+      },
+      {
+        "otazka": "Ve které mobilní hře se staráš o farmu?",
+        "odpoved": "Hay Day"
+      },
+      {
+        "otazka": "Ve které mobilní hře stavíš město a farmu zároveň?",
+        "odpoved": "Township"
+      },
+      {
+        "otazka": "Ve které aplikaci se učíš jazyky se zelenou sovou?",
+        "odpoved": "Duolingo"
+      },
+      {
+        "otazka": "Ve které hře skáčeš s kostkou do rytmu hudby přes trny?",
+        "odpoved": "Geometry Dash"
+      },
+      {
+        "otazka": "Ve které mobilní hře jedeš autem přes kopce a sbíráš mince?",
+        "odpoved": "Hill Climb Racing"
+      },
+      {
+        "otazka": "Ve které hře šíříš nemoc po celém světě?",
+        "odpoved": "Plague Inc."
+      },
+      {
+        "otazka": "Ve které hře lezeš s kladivem v kotli na horu?",
+        "odpoved": "Getting Over It"
+      }
+    ]
+  },
+  {
+    "tema": "Sport a videohry",
+    "nazev": "Minecraft",
+    "zasobnik": [
+      {
+        "otazka": "Jak se jmenuje zelené monstrum, které se připlíží a vybuchne?",
+        "odpoved": "Creeper"
+      },
+      {
+        "otazka": "Jak se jmenuje vysoké černé monstrum, které nesmíš pozorovat do očí?",
+        "odpoved": "Enderman"
+      },
+      {
+        "otazka": "Jak se jmenuje nemrtvé monstrum, které v noci útočí na hráče?",
+        "odpoved": "Zombie"
+      },
+      {
+        "otazka": "Jak se jmenuje monstrum, které střílí šípy z luku?",
+        "odpoved": "Skeleton"
+      },
+      {
+        "otazka": "Jak se jmenuje monstrum s osmi nohama, které leze po zdech?",
+        "odpoved": "Spider"
+      },
+      {
+        "otazka": "Jak se jmenuje zelená kostka, která se po zabití rozdělí na menší?",
+        "odpoved": "Slime"
+      },
+      {
+        "otazka": "Jak se jmenuje drak, kterého porazíš v Endu?",
+        "odpoved": "Ender Dragon"
+      },
+      {
+        "otazka": "Jak se jmenuje tříhlavý boss, kterého vyvoláš z písku duší?",
+        "odpoved": "Wither"
+      },
+      {
+        "otazka": "Jak se jmenuje výchozí mužská postava hráče?",
+        "odpoved": "Steve"
+      },
+      {
+        "otazka": "Jak se jmenuje výchozí ženská postava hráče?",
+        "odpoved": "Alex"
+      },
+      {
+        "otazka": "Jak se jmenuje vesničan, se kterým obchoduješ za smaragdy?",
+        "odpoved": "Villager"
+      },
+      {
+        "otazka": "Jak se jmenuje zelený drahokam, kterým platíš vesničanům?",
+        "odpoved": "Emerald"
+      },
+      {
+        "otazka": "Jak se jmenuje vzácný modrý drahokam na nejlepší nástroje?",
+        "odpoved": "Diamond"
+      },
+      {
+        "otazka": "Jak se jmenuje nejsilnější materiál z Netheru?",
+        "odpoved": "Netherite"
+      },
+      {
+        "otazka": "Jak se jmenuje černý blok, ze kterého stavíš portál do Netheru?",
+        "odpoved": "Obsidian"
+      },
+      {
+        "otazka": "Jak se jmenuje ohnivá dimenze plná lávy?",
+        "odpoved": "Nether"
+      },
+      {
+        "otazka": "Jak se jmenuje dimenze, kde žije Ender Dragon?",
+        "odpoved": "The End"
+      },
+      {
+        "otazka": "Jak se jmenuje stůl, na kterém vyrábíš předměty?",
+        "odpoved": "Crafting Table"
+      },
+      {
+        "otazka": "Jak se jmenuje pec, ve které tavíš rudy a pečeš jídlo?",
+        "odpoved": "Furnace"
+      },
+      {
+        "otazka": "Jak se jmenuje nástroj na těžení kamene a rud?",
+        "odpoved": "Pickaxe"
+      },
+      {
+        "otazka": "Jak se jmenuje nástroj na kácení stromů?",
+        "odpoved": "Axe"
+      },
+      {
+        "otazka": "Jak se jmenuje nástroj na kopání hlíny a písku?",
+        "odpoved": "Shovel"
+      },
+      {
+        "otazka": "Jak se jmenuje zbraň na boj zblízka?",
+        "odpoved": "Sword"
+      },
+      {
+        "otazka": "Jak se jmenuje zbraň, kterou střílíš šípy?",
+        "odpoved": "Bow"
+      },
+      {
+        "otazka": "Jak se jmenuje předmět, kterým se bráníš před útoky?",
+        "odpoved": "Shield"
+      },
+      {
+        "otazka": "Jak se jmenuje pochodeň, kterou osvětluješ jeskyně?",
+        "odpoved": "Torch"
+      },
+      {
+        "otazka": "Jak se jmenuje postel, ve které přespíš noc?",
+        "odpoved": "Bed"
+      },
+      {
+        "otazka": "Jak se jmenuje truhla na ukládání věcí?",
+        "odpoved": "Chest"
+      },
+      {
+        "otazka": "Jak se jmenuje červený prach na elektrické obvody?",
+        "odpoved": "Redstone"
+      },
+      {
+        "otazka": "Jak se jmenuje výbušný blok, který vybuchne po zapálení?",
+        "odpoved": "TNT"
+      },
+      {
+        "otazka": "Jak se jmenuje stůl, na kterém očarováváš nástroje?",
+        "odpoved": "Enchanting Table"
+      },
+      {
+        "otazka": "Jak se jmenuje kovadlina na opravování a pojmenování věcí?",
+        "odpoved": "Anvil"
+      },
+      {
+        "otazka": "Jak se jmenuje kýbl na vodu a lávu?",
+        "odpoved": "Bucket"
+      },
+      {
+        "otazka": "Co naliješ do kýble, abys uhasil oheň a zpomalil pád?",
+        "odpoved": "Water"
+      },
+      {
+        "otazka": "Jak se jmenuje žhavá tekutina v Netheru a jeskyních?",
+        "odpoved": "Lava"
+      },
+      {
+        "otazka": "Co postavíš z obsidiánu, abys cestoval do Netheru?",
+        "odpoved": "Portal"
+      },
+      {
+        "otazka": "Jak se jmenuje oblast s vlastním podnebím, třeba poušť nebo tundra?",
+        "odpoved": "Biome"
+      },
+      {
+        "otazka": "Jak se jmenuje biom plný písku a kaktusů?",
+        "odpoved": "Desert"
+      },
+      {
+        "otazka": "Jak se jmenuje biom s obřími stromy a papoušky?",
+        "odpoved": "Jungle"
+      },
+      {
+        "otazka": "Jak se jmenuje biom pokrytý sněhem?",
+        "odpoved": "Snowy Plains"
+      },
+      {
+        "otazka": "Jak se jmenuje obrovský vodní biom s korály?",
+        "odpoved": "Ocean"
+      },
+      {
+        "otazka": "Jak se jmenuje podzemní jeskyně plná rud a monster?",
+        "odpoved": "Cave"
+      },
+      {
+        "otazka": "Jak se jmenuje pevnost, kde najdeš portál do Endu?",
+        "odpoved": "Stronghold"
+      },
+      {
+        "otazka": "Jak se jmenuje opuštěný důl s kolejemi?",
+        "odpoved": "Mineshaft"
+      },
+      {
+        "otazka": "Jak se jmenuje vesnice, kde žijí vesničané?",
+        "odpoved": "Village"
+      },
+      {
+        "otazka": "Jak se jmenuje železný obr, který chrání vesnici?",
+        "odpoved": "Iron Golem"
+      },
+      {
+        "otazka": "Jak se jmenuje růžové zvíře, ze kterého je vepřové?",
+        "odpoved": "Pig"
+      },
+      {
+        "otazka": "Jak se jmenuje zvíře, které dojíš a dává kůži?",
+        "odpoved": "Cow"
+      },
+      {
+        "otazka": "Jak se jmenuje zvíře, které stříháš na vlnu?",
+        "odpoved": "Sheep"
+      },
+      {
+        "otazka": "Jak se jmenuje zvíře, které snáší vejce?",
+        "odpoved": "Chicken"
+      },
+      {
+        "otazka": "Jak se jmenuje zvíře, které osedláš a jezdíš na něm?",
+        "odpoved": "Horse"
+      },
+      {
+        "otazka": "Jak se jmenuje zvíře, které ochočíš kostí a stane se psem?",
+        "odpoved": "Wolf"
+      },
+      {
+        "otazka": "Jak se jmenuje zvíře, které ochočíš rybou a plaší creepery?",
+        "odpoved": "Cat"
+      },
+      {
+        "otazka": "Jak se jmenuje hmyz, který dělá med a bodá?",
+        "odpoved": "Bee"
+      },
+      {
+        "otazka": "Jak se jmenuje růžový vodní tvor z jeskyní?",
+        "odpoved": "Axolotl"
+      },
+      {
+        "otazka": "Jak se jmenuje slepý boss z hlubin, který slyší každý zvuk?",
+        "odpoved": "Warden"
+      },
+      {
+        "otazka": "Jak se jmenuje nájezdník s kuší, který útočí na vesnice?",
+        "odpoved": "Pillager"
+      },
+      {
+        "otazka": "Jak se jmenuje čarodějnice, která hází lektvary?",
+        "odpoved": "Witch"
+      },
+      {
+        "otazka": "Jak se jmenuje ohnivé monstrum z Netheru, které střílí ohnivé koule?",
+        "odpoved": "Blaze"
+      },
+      {
+        "otazka": "Jak se jmenuje obří létající monstrum z Netheru, které pláče a střílí?",
+        "odpoved": "Ghast"
+      },
+      {
+        "otazka": "Jak se jmenuje prasečí obyvatel Netheru, který miluje zlato?",
+        "odpoved": "Piglin"
+      },
+      {
+        "otazka": "Jak se jmenuje zlaté jablko, které tě vyléčí a posílí?",
+        "odpoved": "Golden Apple"
+      },
+      {
+        "otazka": "Jak se jmenuje vzácné očarované zlaté jablko z truhel?",
+        "odpoved": "Enchanted Golden Apple"
+      },
+      {
+        "otazka": "Jak se jmenují křídla, se kterými létáš z End City?",
+        "odpoved": "Elytra"
+      },
+      {
+        "otazka": "Jak se jmenuje totem, který tě zachrání před smrtí?",
+        "odpoved": "Totem of Undying"
+      },
+      {
+        "otazka": "Jak se jmenuje perla, kterou házíš a teleportuješ se?",
+        "odpoved": "Ender Pearl"
+      },
+      {
+        "otazka": "Jak se jmenuje oko, které tě vede k pevnosti?",
+        "odpoved": "Eye of Ender"
+      },
+      {
+        "otazka": "Jak se jmenují zelené kuličky, které sbíráš na očarování?",
+        "odpoved": "Experience"
+      },
+      {
+        "otazka": "Co ukazují srdíčka nad inventářem?",
+        "odpoved": "Health"
+      },
+      {
+        "otazka": "Co ukazuje řada stehen nad inventářem?",
+        "odpoved": "Hunger"
+      },
+      {
+        "otazka": "Jak se jmenuje režim, kde musíš jíst, těžit a přežít?",
+        "odpoved": "Survival"
+      },
+      {
+        "otazka": "Jak se jmenuje režim s neomezenými bloky a létáním?",
+        "odpoved": "Creative"
+      },
+      {
+        "otazka": "Jak se jmenuje režim, kde máš jen jeden život?",
+        "odpoved": "Hardcore"
+      },
+      {
+        "otazka": "Jak se jmenuje režim pro hraní vlastních map?",
+        "odpoved": "Adventure"
+      },
+      {
+        "otazka": "Jak se jmenuje přezdívka tvůrce Minecraftu Markuse Perssona?",
+        "odpoved": "Notch"
+      },
+      {
+        "otazka": "Jak se jmenuje studio, které vytvořilo Minecraft?",
+        "odpoved": "Mojang"
+      },
+      {
+        "otazka": "Jaká firma koupila Minecraft v roce 2014?",
+        "odpoved": "Microsoft"
+      },
+      {
+        "otazka": "Jak se jmenuje původní verze Minecraftu pro počítač?",
+        "odpoved": "Java Edition"
+      },
+      {
+        "otazka": "Jak se jmenuje verze Minecraftu pro konzole a mobily?",
+        "odpoved": "Bedrock Edition"
+      },
+      {
+        "otazka": "Jak se jmenuje akční hra ze světa Minecraftu o procházení dungeonů?",
+        "odpoved": "Minecraft Dungeons"
+      },
+      {
+        "otazka": "Jak se jmenuje strategická hra ze světa Minecraftu?",
+        "odpoved": "Minecraft Legends"
+      },
+      {
+        "otazka": "Jak se jmenuje slavná legenda o duchovi se svítícíma očima?",
+        "odpoved": "Herobrine"
+      },
+      {
+        "otazka": "Z čeho je složený celý svět Minecraftu?",
+        "odpoved": "Block"
+      },
+      {
+        "otazka": "Co získáš pokácením stromu?",
+        "odpoved": "Wood"
+      },
+      {
+        "otazka": "Co získáš vytěžením kamene krumpáčem?",
+        "odpoved": "Stone"
+      },
+      {
+        "otazka": "Jak se jmenuje kov, ze kterého děláš brnění a nástroje po kameni?",
+        "odpoved": "Iron"
+      },
+      {
+        "otazka": "Jak se jmenuje žlutý kov, který milují piglini?",
+        "odpoved": "Gold"
+      },
+      {
+        "otazka": "Jak se jmenuje černé palivo do pece a pochodní?",
+        "odpoved": "Coal"
+      },
+      {
+        "otazka": "Co vznikne roztavením písku v peci?",
+        "odpoved": "Glass"
+      },
+      {
+        "otazka": "Co upečeš z pšenice?",
+        "odpoved": "Bread"
+      },
+      {
+        "otazka": "Co upečeš z mléka, vajec, cukru a pšenice?",
+        "odpoved": "Cake"
+      },
+      {
+        "otazka": "Jak se jmenuje prut na chytání ryb?",
+        "odpoved": "Fishing Rod"
+      },
+      {
+        "otazka": "Jak se jmenuje člun, ve kterém pluješ po vodě?",
+        "odpoved": "Boat"
+      },
+      {
+        "otazka": "Jak se jmenuje vozík, který jezdí po kolejích?",
+        "odpoved": "Minecart"
+      },
+      {
+        "otazka": "Po čem jezdí důlní vozík?",
+        "odpoved": "Rail"
+      },
+      {
+        "otazka": "Jak se jmenuje páka na zapínání redstonu?",
+        "odpoved": "Lever"
+      },
+      {
+        "otazka": "Jak se jmenuje tlačítko na otevírání dveří?",
+        "odpoved": "Button"
+      },
+      {
+        "otazka": "Co otevřeš, abys vešel do domu?",
+        "odpoved": "Door"
+      },
+      {
+        "otazka": "Po čem lezeš nahoru po zdi?",
+        "odpoved": "Ladder"
+      },
+      {
+        "otazka": "Jak se jmenují schody z bloků?",
+        "odpoved": "Stairs"
+      },
+      {
+        "otazka": "Jak se jmenuje plot kolem zvířat?",
+        "odpoved": "Fence"
+      },
+      {
+        "otazka": "Jak se jmenuje cedule, na kterou píšeš text?",
+        "odpoved": "Sign"
       }
     ]
   },

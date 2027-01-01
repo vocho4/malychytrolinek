@@ -22108,123 +22108,335 @@ const SADY = [
   {
     "tema": "Videohry",
     "nazev": "Klasické videohry",
-    "otazky": {
-      "T": {
+    "zasobnik": [
+      {
         "otazka": "Poznej hru ze screenshotu. Nápověda: padající dílky skládáš do řad.",
         "odpoved": "Tetris",
         "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Gtetrinet.png?width=640"
       },
-      "P": {
+      {
         "otazka": "Poznej hru ze screenshotu. Nápověda: dvě pálky a míček, jako stolní tenis.",
         "odpoved": "Pong",
         "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Pong.svg?width=640"
       },
-      "M": {
+      {
         "otazka": "Poznej hru ze screenshotu. Nápověda: instalatér skáče po cihlách a zachraňuje princeznu.",
         "odpoved": "Super Mario Bros.",
         "obrazek": "https://en.wikipedia.org/wiki/Special:FilePath/NES_Super_Mario_Bros.png?width=640"
       },
-      "A": {
-        "otazka": "Ve které hře střílíš na vesmírné vetřelce, kteří se blíží v řadách?",
-        "odpoved": "Space Invaders"
-      },
-      "B": {
-        "otazka": "Jak se jmenuje hra, kde žába přeskakuje silnici a řeku?",
-        "odpoved": "Frogger"
-      },
-      "C": {
-        "otazka": "Jak se jmenuje střílečka, kde bráníš Zemi před raketami padajícími na města?",
-        "odpoved": "Missile Command"
-      },
-      "D": {
-        "otazka": "Ve které hře opice hází sudy po stavebních lešeních?",
-        "odpoved": "Donkey Kong"
-      },
-      "E": {
-        "otazka": "Jak se jmenuje textová adventura z roku 1976 o jeskyni?",
-        "odpoved": "Adventure (Colossal Cave Adventure)"
-      },
-      "F": {
-        "otazka": "Jak se jmenuje závodní hra z roku 1982 s pohledem shora?",
-        "odpoved": "Pole Position"
-      },
-      "G": {
+      {
         "otazka": "Ve které hře jí žlutý hrdina tečky v bludišti a utíká duchům?",
         "odpoved": "Pac-Man"
       },
-      "H": {
-        "otazka": "Jak se jmenuje hra, kde had roste po snědení jídla?",
-        "odpoved": "Had (Snake)"
-      },
-      "CH": {
-        "otazka": "Jak se jmenuje šachová hra z roku 1980 pro Atari?",
-        "odpoved": "Chess (Video Chess)"
-      },
-      "I": {
-        "otazka": "Která hra z roku 1978 má vetřelce v názvu anglicky Invaders?",
+      {
+        "otazka": "Ve které hře střílíš na vesmírné vetřelce, kteří se blíží v řadách?",
         "odpoved": "Space Invaders"
       },
-      "J": {
+      {
+        "otazka": "Jak se jmenuje hra, kde žába přeskakuje silnici a řeku?",
+        "odpoved": "Frogger"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka, kde bráníš města před padajícími raketami?",
+        "odpoved": "Missile Command"
+      },
+      {
+        "otazka": "Ve které hře opice hází sudy po stavebních lešeních?",
+        "odpoved": "Donkey Kong"
+      },
+      {
+        "otazka": "Jak se jmenuje textová adventura z roku 1976 o jeskyni?",
+        "odpoved": "Adventure"
+      },
+      {
+        "otazka": "Jak se jmenuje závodní hra z roku 1982 od Namca?",
+        "odpoved": "Pole Position"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde had roste po snědení jídla?",
+        "odpoved": "Snake"
+      },
+      {
         "otazka": "Jak se jmenuje plošinovka, kde rytíř létá na pštrosovi?",
         "odpoved": "Joust"
       },
-      "K": {
+      {
         "otazka": "Jak se jmenuje hra, kde kopeš tunely a nafukuješ nepřátele?",
         "odpoved": "Dig Dug"
       },
-      "L": {
+      {
         "otazka": "Ve které hře přistáváš s lunárním modulem na Měsíci?",
         "odpoved": "Lunar Lander"
       },
-      "N": {
-        "otazka": "Jaká konzole od Nintenda vyšla v roce 1983 v Japonsku jako Famicom?",
-        "odpoved": "NES (Nintendo Entertainment System)"
-      },
-      "O": {
-        "otazka": "Jak se jmenovala první domácí konzole z roku 1972?",
-        "odpoved": "Magnavox Odyssey"
-      },
-      "Q": {
+      {
         "otazka": "Jak se jmenuje hra, kde skáčeš po barevných krychlích a přebarvuješ je?",
         "odpoved": "Q*bert"
       },
-      "R": {
+      {
         "otazka": "Ve které hře střílíš na asteroidy z trojúhelníkové lodi?",
         "odpoved": "Asteroids"
       },
-      "S": {
-        "otazka": "Jak se jmenuje modrý ježek od Segy?",
-        "odpoved": "Sonic"
+      {
+        "otazka": "Jak se jmenuje hra s modrým ježkem od Segy?",
+        "odpoved": "Sonic the Hedgehog"
       },
-      "U": {
-        "otazka": "Jak se jmenuje hra z roku 1992, kde bojují postavy v aréně a padá známá hláška Fatality?",
+      {
+        "otazka": "Jak se jmenuje bojová hra z roku 1992 se známou hláškou Finish him?",
         "odpoved": "Mortal Kombat"
       },
-      "V": {
+      {
         "otazka": "Ve které hře ničíš zeď míčkem odráženým od pálky?",
         "odpoved": "Breakout"
       },
-      "W": {
+      {
         "otazka": "Jak se jmenuje střílečka z roku 1992 odehrávající se v hradě plném nacistů?",
         "odpoved": "Wolfenstein 3D"
       },
-      "X": {
+      {
         "otazka": "Jak se jmenuje vesmírná střílečka firmy Namco z roku 1979?",
         "odpoved": "Galaxian"
       },
-      "Y": {
+      {
         "otazka": "Jak se jmenuje zelený dinosaurus, na kterém jezdí Mario?",
         "odpoved": "Yoshi"
       },
-      "Z": {
+      {
         "otazka": "Jak se jmenuje adventurní série s Linkem a princeznou Zeldou?",
         "odpoved": "The Legend of Zelda"
       },
-      "Ž": {
-        "otazka": "Jak se jmenuje žlutá postavička, která jí tečky v bludišti?",
-        "odpoved": "Pac-Man"
+      {
+        "otazka": "Jak se jmenuje hra, kde pálkou odrážíš míček a rozbíjíš cihly, nástupce Breakoutu?",
+        "odpoved": "Arkanoid"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde dva dráčci chytají nepřátele do bublin?",
+        "odpoved": "Bubble Bobble"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka, kde střílíš na stonožku mezi houbami?",
+        "odpoved": "Centipede"
+      },
+      {
+        "otazka": "Jak se jmenuje vesmírná střílečka z roku 1981, kde zachraňuješ lidi před mimozemšťany?",
+        "odpoved": "Defender"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka z roku 1993, kde bojuješ s démony na Marsu?",
+        "odpoved": "Doom"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka s hláškujícím hrdinou a slunečními brýlemi?",
+        "odpoved": "Duke Nukem 3D"
+      },
+      {
+        "otazka": "Jak se jmenuje motokrosová hra od Nintenda z roku 1984?",
+        "odpoved": "Excitebike"
+      },
+      {
+        "otazka": "Jak se jmenuje kooperativní hra v bludišti pro čtyři hráče z roku 1985?",
+        "odpoved": "Gauntlet"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde rytíř Arthur bojuje s duchy a démony?",
+        "odpoved": "Ghosts 'n Goblins"
+      },
+      {
+        "otazka": "Jak se jmenuje mlátička s barbary a sekerami od Segy?",
+        "odpoved": "Golden Axe"
+      },
+      {
+        "otazka": "Jak se jmenuje vesmírná střílečka od Konami s lodí Vic Viper?",
+        "odpoved": "Gradius"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde dva horolezci lezou na ledovou horu?",
+        "odpoved": "Ice Climber"
+      },
+      {
+        "otazka": "Jak se jmenuje bojová hra z roku 1984 od Jordana Mechnera?",
+        "odpoved": "Karateka"
+      },
+      {
+        "otazka": "Jak se jmenuje mlátička, kde bojuješ v chrámu o záchranu Sylvie?",
+        "odpoved": "Kung Fu Master"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde zachraňuješ malé zelenovlasé tvorečky před pádem?",
+        "odpoved": "Lemmings"
+      },
+      {
+        "otazka": "Jak se jmenuje modrý robotí hrdina od Capcomu?",
+        "odpoved": "Mega Man"
+      },
+      {
+        "otazka": "Jak se jmenuje série se Samus Aran v brnění bojující s vesmírnými piráty?",
+        "odpoved": "Metroid"
+      },
+      {
+        "otazka": "Jak se jmenuje závodní hra od Segy s červeným Ferrari?",
+        "odpoved": "Out Run"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde na kole rozvážíš noviny?",
+        "odpoved": "Paperboy"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde dobrodruh skáče přes jámy a krokodýly v džungli?",
+        "odpoved": "Pitfall!"
+      },
+      {
+        "otazka": "Jak se jmenuje plošinovka z roku 1989, kde princ zachraňuje princeznu do hodiny?",
+        "odpoved": "Prince of Persia"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde obří monstra ničí města?",
+        "odpoved": "Rampage"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka, kde letíš nad řekou a střílíš lodě a vrtulníky?",
+        "odpoved": "River Raid"
+      },
+      {
+        "otazka": "Jak se jmenuje arénová střílečka, kde zachraňuješ poslední lidskou rodinu?",
+        "odpoved": "Robotron: 2084"
+      },
+      {
+        "otazka": "Jak se jmenuje hra od Segy o ninjovi Joe Musashi?",
+        "odpoved": "Shinobi"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde stavíš a řídíš vlastní město?",
+        "odpoved": "SimCity"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde řídíš špionážní auto plné zbraní?",
+        "odpoved": "Spy Hunter"
+      },
+      {
+        "otazka": "Jak se jmenuje bojová hra s Ryuem a Kenem z roku 1991?",
+        "odpoved": "Street Fighter II"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka, kde střílíš do geometrického tunelu?",
+        "odpoved": "Tempest"
+      },
+      {
+        "otazka": "Jak se jmenuje výuková hra o cestě osadníků na západ Ameriky?",
+        "odpoved": "The Oregon Trail"
+      },
+      {
+        "otazka": "Jak se jmenuje hra podle filmu, kde závodí světelné motorky?",
+        "odpoved": "Tron"
+      },
+      {
+        "otazka": "Jak se jmenuje série RPG od Richarda Garriotta o zemi Britannia?",
+        "odpoved": "Ultima"
+      },
+      {
+        "otazka": "Jak se jmenuje série RPG z roku 1981 odehrávající se v podzemí?",
+        "odpoved": "Wizardry"
+      },
+      {
+        "otazka": "Jak se jmenuje vertikální střílečka od Namca z roku 1983?",
+        "odpoved": "Xevious"
+      },
+      {
+        "otazka": "Jak se jmenuje izometrická střílečka s lodí létající nad pevností?",
+        "odpoved": "Zaxxon"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde pokládáš bomby a ničíš zdi i soupeře?",
+        "odpoved": "Bomberman"
+      },
+      {
+        "otazka": "Jak se jmenuje série, kde lovec upírů bojuje v Draculově hradě?",
+        "odpoved": "Castlevania"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka pro dva hráče s vojáky v džungli?",
+        "odpoved": "Contra"
+      },
+      {
+        "otazka": "Jak se jmenuje mlátička s bratry Billym a Jimmym?",
+        "odpoved": "Double Dragon"
+      },
+      {
+        "otazka": "Jak se jmenuje hra o žížale v superobkleku?",
+        "odpoved": "Earthworm Jim"
+      },
+      {
+        "otazka": "Jak se jmenuje slavná série RPG od Square se krystaly a chocoby?",
+        "odpoved": "Final Fantasy"
+      },
+      {
+        "otazka": "Jak se jmenuje růžový hrdina od Nintenda, který vdechuje nepřátele?",
+        "odpoved": "Kirby"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde hledáš miny v poli čísel?",
+        "odpoved": "Minesweeper"
+      },
+      {
+        "otazka": "Jak se jmenuje karetní hra pro jednoho hráče na počítači?",
+        "odpoved": "Solitaire"
+      },
+      {
+        "otazka": "Jak se jmenuje hra, kde růžoví červi bojují bazukami a granáty?",
+        "odpoved": "Worms"
+      },
+      {
+        "otazka": "Jak se jmenuje strategie, kde buduješ civilizaci od doby kamenné?",
+        "odpoved": "Age of Empires"
+      },
+      {
+        "otazka": "Jak se jmenuje strategie Sida Meiera, kde vedeš národ přes dějiny?",
+        "odpoved": "Civilization"
+      },
+      {
+        "otazka": "Jak se jmenuje akční RPG z roku 1996 o boji s pánem hrůzy?",
+        "odpoved": "Diablo"
+      },
+      {
+        "otazka": "Jak se jmenuje střílečka s Gordonem Freemanem z roku 1998?",
+        "odpoved": "Half-Life"
+      },
+      {
+        "otazka": "Jak se jmenuje první hra Pokémon pro Game Boy z roku 1996?",
+        "odpoved": "Pokémon Red"
+      },
+      {
+        "otazka": "Jak se jmenuje strategie s Terrany, Zergy a Protossy?",
+        "odpoved": "StarCraft"
+      },
+      {
+        "otazka": "Jak se jmenuje strategie s lidmi a orky od Blizzardu?",
+        "odpoved": "Warcraft"
+      },
+      {
+        "otazka": "Jak se jmenuje kapesní konzole od Nintenda z roku 1989?",
+        "odpoved": "Game Boy"
+      },
+      {
+        "otazka": "Jak se jmenuje domácí konzole z roku 1977, na které vyšel Pitfall!?",
+        "odpoved": "Atari 2600"
+      },
+      {
+        "otazka": "Jak se jmenuje nejprodávanější domácí počítač osmdesátých let?",
+        "odpoved": "Commodore 64"
+      },
+      {
+        "otazka": "Jak se jmenuje konzole od Nintenda z roku 1983, v Japonsku Famicom?",
+        "odpoved": "Nintendo Entertainment System"
+      },
+      {
+        "otazka": "Jak se jmenuje konzole od Segy, v Evropě zvaná Mega Drive?",
+        "odpoved": "Sega Genesis"
+      },
+      {
+        "otazka": "Jak se jmenuje první konzole od Sony z roku 1994?",
+        "odpoved": "PlayStation"
       }
-    }
+    ]
   },
   {
     "tema": "Křesťanství",

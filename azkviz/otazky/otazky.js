@@ -23755,7 +23755,7 @@ const SADY = [
         "odpoved": "Diego Maradona"
       },
       {
-        "otazka": "Který francouzský záložník získal Zlatý míč v roce 2022?",
+        "otazka": "Který francouzský útočník získal Zlatý míč v roce 2022?",
         "odpoved": "Karim Benzema"
       },
       {
@@ -23839,26 +23839,6 @@ const SADY = [
         "odpoved": "Tomáš Souček"
       },
       {
-        "otazka": "Který český útočník přestoupil z Leverkusenu do Hoffenheimu?",
-        "odpoved": "Adam Hložek"
-      },
-      {
-        "otazka": "Který český obránce přestoupil ze Sparty do Girony a pak do Wolverhamptonu?",
-        "odpoved": "Ladislav Krejčí"
-      },
-      {
-        "otazka": "Který český brankář byl v Manchesteru United a Leverkusenu?",
-        "odpoved": "Matěj Kovář"
-      },
-      {
-        "otazka": "Který český křídelník hrál za Wolfsburg a Rangers?",
-        "odpoved": "Václav Černý"
-      },
-      {
-        "otazka": "Který český obránce přestoupil ze Sparty do Boloně?",
-        "odpoved": "Martin Vitík"
-      },
-      {
         "otazka": "Který český záložník hrál za West Ham jako pravý obránce?",
         "odpoved": "Vladimír Coufal"
       },
@@ -23875,24 +23855,12 @@ const SADY = [
         "odpoved": "Jan Koller"
       },
       {
-        "otazka": "Který český záložník byl kapitánem Arsenalu a hrál za Dortmund?",
+        "otazka": "Který český záložník hrál za Dortmund a Arsenal a byl kapitánem české reprezentace?",
         "odpoved": "Tomáš Rosický"
       },
       {
         "otazka": "Který český útočník dal pět gólů v jednom zápase Bundesligy za Leverkusen?",
         "odpoved": "Patrik Schick"
-      },
-      {
-        "otazka": "Který český fotbalista hrál za Lazio, Manchester United a Bordeaux?",
-        "odpoved": "Vladimír Šmicer"
-      },
-      {
-        "otazka": "Který český obránce hrál za Fiorentinu, Juventus a Atlético Madrid?",
-        "odpoved": "Tomáš Ujfaluši"
-      },
-      {
-        "otazka": "Který český záložník hrál za Hamburg a Wolfsburg a dal gól na MS 2006?",
-        "odpoved": "David Jarolím"
       },
       {
         "otazka": "Který klub vyhrál první ročník Poháru mistrů evropských zemí v roce 1956?",
@@ -23972,7 +23940,7 @@ const SADY = [
       },
       {
         "otazka": "Který německý císař Franz Beckenbauer hrál za Bayern a vyhrál MS jako hráč i trenér, jak se jmenuje příjmením?",
-        "odpoved": "Beckenbauer"
+        "odpoved": "Franz Beckenbauer"
       },
       {
         "otazka": "Který nizozemský génius vymyslel totální fotbal a hrál za Ajax a Barcelonu?",
@@ -23981,10 +23949,6 @@ const SADY = [
       {
         "otazka": "Který argentinský útočník Interu Milán je kapitánem klubu?",
         "odpoved": "Lautaro Martínez"
-      },
-      {
-        "otazka": "Který uruguayský útočník Realu Madrid hraje jako záložník i křídlo?",
-        "odpoved": "Federico Valverde"
       },
       {
         "otazka": "Který španělský záložník Barcelony je mistrem Evropy z roku 2024?",
@@ -24007,16 +23971,8 @@ const SADY = [
         "odpoved": "Son Heung-min"
       },
       {
-        "otazka": "Který japonský křídelník hraje za Brighton?",
-        "odpoved": "Kaoru Mitoma"
-      },
-      {
         "otazka": "Který americký křídelník hraje za AC Milán?",
         "odpoved": "Christian Pulisic"
-      },
-      {
-        "otazka": "Který mexický útočník hrál za Manchester United a Real Madrid?",
-        "odpoved": "Javier Hernández"
       },
       {
         "otazka": "Který kolumbijský záložník zazářil na MS 2014 za Kolumbii?",
@@ -24039,16 +23995,8 @@ const SADY = [
         "odpoved": "Mario Mandžukić"
       },
       {
-        "otazka": "Který srbský útočník hrál za Juventus a Fulham?",
-        "odpoved": "Aleksandar Mitrović"
-      },
-      {
         "otazka": "Který dánský záložník hrál za Tottenham, Inter a Manchester United?",
         "odpoved": "Christian Eriksen"
-      },
-      {
-        "otazka": "Který finský brankář chytal za Leverkusen?",
-        "odpoved": "Lukáš Hrádecký"
       },
       {
         "otazka": "Která země pořádala mistrovství světa v roce 2018?",
@@ -24155,24 +24103,12 @@ const SADY = [
         "odpoved": "Galatasaray"
       },
       {
-        "otazka": "Který řecký klub z Athén vyhrál Konferenční ligu v roce 2024?",
-        "odpoved": "Olympiakos"
-      },
-      {
         "otazka": "Který anglický klub vyhrál Konferenční ligu v roce 2023?",
         "odpoved": "West Ham United"
       },
       {
         "otazka": "Který španělský klub vyhrál Evropskou ligu sedmkrát?",
         "odpoved": "Sevilla"
-      },
-      {
-        "otazka": "Který německý klub vyhrál Evropskou ligu v roce 2022?",
-        "odpoved": "Eintracht Frankfurt"
-      },
-      {
-        "otazka": "Který italský klub vyhrál Evropskou ligu v roce 2024?",
-        "odpoved": "Atalanta"
       },
       {
         "otazka": "Který anglický klub vyhrál Evropskou ligu v roce 2025 proti Manchesteru United?",
@@ -24203,136 +24139,20 @@ const SADY = [
         "odpoved": "Mohamed Salah"
       },
       {
-        "otazka": "Který nizozemský záložník Barcelony je synem bývalého hráče?",
-        "odpoved": "Frenkie de Jong"
-      },
-      {
         "otazka": "Který německý mladík z Leverkusenu přestoupil do Liverpoolu?",
         "odpoved": "Florian Wirtz"
-      },
-      {
-        "otazka": "Který anglický záložník Chelsea přestoupil z Manchesteru City?",
-        "odpoved": "Cole Palmer"
-      },
-      {
-        "otazka": "Který španělský obránce Manchesteru City je mistrem Evropy?",
-        "odpoved": "Rodri"
-      },
-      {
-        "otazka": "Který italský záložník Newcastlu byl potrestán za sázení?",
-        "odpoved": "Sandro Tonali"
-      },
-      {
-        "otazka": "Který brazilský útočník Arsenalu hrál za Manchester City?",
-        "odpoved": "Gabriel Jesus"
-      },
-      {
-        "otazka": "Který kolumbijský křídelník hrál za Liverpool a Bayern?",
-        "odpoved": "Luis Díaz"
       },
       {
         "otazka": "Který senegalský útočník hrál za Liverpool a Bayern?",
         "odpoved": "Sadio Mané"
       },
       {
-        "otazka": "Který alžírský křídelník hrál za Manchester City a Leicester?",
-        "odpoved": "Riyad Mahrez"
-      },
-      {
         "otazka": "Který marocký obránce PSG zazářil na MS 2022?",
         "odpoved": "Achraf Hakimi"
       },
       {
-        "otazka": "Který kanadský obránce hraje za Bayern Mnichov?",
-        "odpoved": "Alphonso Davies"
-      },
-      {
-        "otazka": "Který americký záložník Juventusu hrál za Schalke a Leeds?",
-        "odpoved": "Weston McKennie"
-      },
-      {
-        "otazka": "Který australský brankář chytá za Tottenham?",
-        "odpoved": "Guglielmo Vicario"
-      },
-      {
-        "otazka": "Který japonský záložník Liverpoolu hrál za Stuttgart?",
-        "odpoved": "Wataru Endo"
-      },
-      {
-        "otazka": "Který korejský obránce hraje za Bayern Mnichov?",
-        "odpoved": "Kim Min-jae"
-      },
-      {
-        "otazka": "Který íránský útočník hrál za Porto a Inter?",
-        "odpoved": "Mehdi Taremi"
-      },
-      {
         "otazka": "Který nigerijský útočník hrál za Neapol a Galatasaray?",
         "odpoved": "Victor Osimhen"
-      },
-      {
-        "otazka": "Který ghanský záložník Arsenalu hrál za Atlético Madrid?",
-        "odpoved": "Thomas Partey"
-      },
-      {
-        "otazka": "Který kamerunský brankář chytá za Manchester United?",
-        "odpoved": "André Onana"
-      },
-      {
-        "otazka": "Který slovenský obránce hrál za Inter a PSG?",
-        "odpoved": "Milan Škriniar"
-      },
-      {
-        "otazka": "Který slovenský záložník Neapole je kapitánem reprezentace?",
-        "odpoved": "Stanislav Lobotka"
-      },
-      {
-        "otazka": "Který polský brankář hrál za Juventus a Barcelonu?",
-        "odpoved": "Wojciech Szczęsny"
-      },
-      {
-        "otazka": "Který maďarský záložník Liverpoolu hrál za Lipsko?",
-        "odpoved": "Dominik Szoboszlai"
-      },
-      {
-        "otazka": "Který rakouský obránce Realu Madrid hrál za Bayern?",
-        "odpoved": "David Alaba"
-      },
-      {
-        "otazka": "Který švýcarský záložník hrál za Arsenal a Leverkusen?",
-        "odpoved": "Granit Xhaka"
-      },
-      {
-        "otazka": "Který ukrajinský brankář chytá za Real Madrid?",
-        "odpoved": "Andrij Lunin"
-      },
-      {
-        "otazka": "Který ukrajinský křídelník Chelsea hrál za Šachtar Doněck?",
-        "odpoved": "Mychajlo Mudryk"
-      },
-      {
-        "otazka": "Který ruský brankář chytal za CSKA Moskva a odehrál přes tisíc zápasů?",
-        "odpoved": "Igor Akinfejev"
-      },
-      {
-        "otazka": "Který švédský útočník Newcastlu hrál za Real Sociedad?",
-        "odpoved": "Alexander Isak"
-      },
-      {
-        "otazka": "Který dánský útočník Manchesteru United hrál za Atalantu?",
-        "odpoved": "Rasmus Højlund"
-      },
-      {
-        "otazka": "Který islandský záložník hrál za Everton a Swansea?",
-        "odpoved": "Gylfi Sigurðsson"
-      },
-      {
-        "otazka": "Který irský obránce hrál za Manchester United a Everton?",
-        "odpoved": "Seamus Coleman"
-      },
-      {
-        "otazka": "Který skotský záložník Manchesteru United hrál za Sporting?",
-        "odpoved": "Scott McTominay"
       },
       {
         "otazka": "Který velšský záložník hrál za Arsenal a Juventus?",
@@ -24343,40 +24163,8 @@ const SADY = [
         "odpoved": "Jude Bellingham"
       },
       {
-        "otazka": "Který francouzský obránce Arsenalu hrál za Saint-Étienne?",
-        "odpoved": "William Saliba"
-      },
-      {
-        "otazka": "Který brazilský obránce Arsenalu hrál za Lille?",
-        "odpoved": "Gabriel Magalhães"
-      },
-      {
-        "otazka": "Který italský záložník Arsenalu hrál za Chelsea a Neapol?",
-        "odpoved": "Jorginho"
-      },
-      {
-        "otazka": "Který španělský brankář Arsenalu hrál za Brentford?",
-        "odpoved": "David Raya"
-      },
-      {
         "otazka": "Který německý útočník Arsenalu hrál za Chelsea a Leverkusen?",
         "odpoved": "Kai Havertz"
-      },
-      {
-        "otazka": "Který belgický křídelník Manchesteru City hrál za Rennes?",
-        "odpoved": "Jérémy Doku"
-      },
-      {
-        "otazka": "Který chorvatský obránce Manchesteru City hrál za Lipsko?",
-        "odpoved": "Joško Gvardiol"
-      },
-      {
-        "otazka": "Který portugalský obránce Manchesteru City hrál za Benficu?",
-        "odpoved": "Rúben Dias"
-      },
-      {
-        "otazka": "Který brazilský brankář Manchesteru City hrál za Benficu?",
-        "odpoved": "Ederson"
       },
       {
         "otazka": "Který španělský záložník Manchesteru City získal Zlatý míč?",
@@ -24395,24 +24183,8 @@ const SADY = [
         "odpoved": "Jan Oblak"
       },
       {
-        "otazka": "Který uruguayský obránce Barcelony hrál za Liverpool?",
-        "odpoved": "Ronald Araújo"
-      },
-      {
-        "otazka": "Který francouzský obránce Barcelony hrál za Sevillu?",
-        "odpoved": "Jules Koundé"
-      },
-      {
         "otazka": "Který polský útočník Barcelony dal přes sto gólů za Bayern?",
         "odpoved": "Robert Lewandowski"
-      },
-      {
-        "otazka": "Který brazilský křídelník Barcelony hrál za Leeds?",
-        "odpoved": "Raphinha"
-      },
-      {
-        "otazka": "Který španělský záložník Barcelony nosí číslo osm?",
-        "odpoved": "Pedri"
       },
       {
         "otazka": "Který německý brankář Barcelony hrál za Mönchengladbach?",
@@ -24423,56 +24195,8 @@ const SADY = [
         "odpoved": "Harry Kane"
       },
       {
-        "otazka": "Který německý záložník Bayernu je odchovancem klubu?",
-        "odpoved": "Joshua Kimmich"
-      },
-      {
-        "otazka": "Který anglický obránce Bayernu hrál za Tottenham?",
-        "odpoved": "Eric Dier"
-      },
-      {
-        "otazka": "Který francouzský křídelník Bayernu hrál za Crystal Palace?",
-        "odpoved": "Michael Olise"
-      },
-      {
-        "otazka": "Který kolumbijský křídelník Bayernu hrál za Liverpool?",
-        "odpoved": "Luis Díaz"
-      },
-      {
-        "otazka": "Který francouzský útočník Interu Milán hrál za Mönchengladbach?",
-        "odpoved": "Marcus Thuram"
-      },
-      {
-        "otazka": "Který turecký záložník Interu Milán hrál za AC Milán?",
-        "odpoved": "Hakan Çalhanoğlu"
-      },
-      {
-        "otazka": "Který italský obránce Interu Milán hrál za Sassuolo?",
-        "odpoved": "Alessandro Bastoni"
-      },
-      {
-        "otazka": "Který portugalský křídelník AC Milán hrál za Lille?",
-        "odpoved": "Rafael Leão"
-      },
-      {
         "otazka": "Který americký křídelník AC Milán hrál za Dortmund a Chelsea?",
         "odpoved": "Christian Pulisic"
-      },
-      {
-        "otazka": "Který francouzský brankář AC Milán hrál za Lille?",
-        "odpoved": "Mike Maignan"
-      },
-      {
-        "otazka": "Který srbský útočník Juventusu hrál za Fiorentinu?",
-        "odpoved": "Dušan Vlahović"
-      },
-      {
-        "otazka": "Který argentinský křídelník Juventusu hrál za Fiorentinu?",
-        "odpoved": "Nicolás González"
-      },
-      {
-        "otazka": "Který italský záložník Neapole hrál za Manchester United?",
-        "odpoved": "Scott McTominay"
       },
       {
         "otazka": "Který belgický záložník Neapole hrál za Manchester City?",
@@ -24481,22 +24205,6 @@ const SADY = [
       {
         "otazka": "Který gruzínský křídelník PSG hrál za Neapol?",
         "odpoved": "Chviča Kvaracchelija"
-      },
-      {
-        "otazka": "Který portugalský záložník PSG hrál za Benficu?",
-        "odpoved": "João Neves"
-      },
-      {
-        "otazka": "Který španělský záložník PSG hrál za Real Sociedad?",
-        "odpoved": "Fabián Ruiz"
-      },
-      {
-        "otazka": "Který marocký obránce PSG hrál za Inter?",
-        "odpoved": "Achraf Hakimi"
-      },
-      {
-        "otazka": "Který ekvádorský obránce PSG hrál za Leverkusen?",
-        "odpoved": "Willian Pacho"
       },
       {
         "otazka": "Která soutěž se hraje mezi nejlepšími evropskými kluby a má hymnu Zadok the Priest?",
@@ -24547,10 +24255,6 @@ const SADY = [
         "odpoved": "Petr Čech"
       },
       {
-        "otazka": "Který český fotbalista vyhrál Pohár UEFA s Liverpoolem v roce 2001?",
-        "odpoved": "Vladimír Šmicer"
-      },
-      {
         "otazka": "Který český trenér vedl českou reprezentaci na Euru 1996?",
         "odpoved": "Dušan Uhrin"
       },
@@ -24585,6 +24289,246 @@ const SADY = [
       {
         "otazka": "Který německý brankář chytal penaltu Panenky ve finále Eura 1976?",
         "odpoved": "Sepp Maier"
+      },
+      {
+        "otazka": "Který francouzský záložník získal tři Zlaté míče v řadě a vyhrál Euro 1984?",
+        "odpoved": "Michel Platini"
+      },
+      {
+        "otazka": "Který severoirský křídelník Manchesteru United byl hvězdou 60. let?",
+        "odpoved": "George Best"
+      },
+      {
+        "otazka": "Který anglický záložník vyhrál MS 1966 a přežil havárii v Mnichově?",
+        "odpoved": "Bobby Charlton"
+      },
+      {
+        "otazka": "Který portugalský útočník Benficy byl králem střelců MS 1966?",
+        "odpoved": "Eusébio"
+      },
+      {
+        "otazka": "Který brazilský křídelník s křivýma nohama vyhrál dvě MS?",
+        "odpoved": "Garrincha"
+      },
+      {
+        "otazka": "Který brazilský záložník s přezdívkou Bílý Pelé hrál za Flamengo?",
+        "odpoved": "Zico"
+      },
+      {
+        "otazka": "Který italský obránce odehrál celou kariéru v AC Milán?",
+        "odpoved": "Paolo Maldini"
+      },
+      {
+        "otazka": "Který italský brankář vyhrál MS 2006 a chytal za Juventus?",
+        "odpoved": "Gianluigi Buffon"
+      },
+      {
+        "otazka": "Který španělský brankář Realu Madrid vyhrál MS i dvě Eura?",
+        "odpoved": "Iker Casillas"
+      },
+      {
+        "otazka": "Který španělský záložník Barcelony řídil hru tiki-taka?",
+        "odpoved": "Xavi Hernández"
+      },
+      {
+        "otazka": "Který španělský záložník dal vítězný gól ve finále MS 2010?",
+        "odpoved": "Andrés Iniesta"
+      },
+      {
+        "otazka": "Který italský záložník s dlouhými vlasy vyhrál MS 2006?",
+        "odpoved": "Andrea Pirlo"
+      },
+      {
+        "otazka": "Který italský útočník odehrál celou kariéru v AS Řím?",
+        "odpoved": "Francesco Totti"
+      },
+      {
+        "otazka": "Který italský útočník byl legendou Juventusu s číslem deset?",
+        "odpoved": "Alessandro Del Piero"
+      },
+      {
+        "otazka": "Který španělský útočník byl dlouho nejlepším střelcem Realu Madrid?",
+        "odpoved": "Raúl González"
+      },
+      {
+        "otazka": "Který velšský křídelník odehrál celou kariéru v Manchesteru United?",
+        "odpoved": "Ryan Giggs"
+      },
+      {
+        "otazka": "Který anglický záložník Manchesteru United byl známý střelami z dálky?",
+        "odpoved": "Paul Scholes"
+      },
+      {
+        "otazka": "Který anglický záložník je nejlepším střelcem historie Chelsea?",
+        "odpoved": "Frank Lampard"
+      },
+      {
+        "otazka": "Který anglický záložník byl kapitánem Liverpoolu a vyhrál Ligu mistrů 2005?",
+        "odpoved": "Steven Gerrard"
+      },
+      {
+        "otazka": "Který anglický obránce byl kapitánem Chelsea?",
+        "odpoved": "John Terry"
+      },
+      {
+        "otazka": "Který španělský obránce s dlouhými vlasy byl kapitánem Barcelony?",
+        "odpoved": "Carles Puyol"
+      },
+      {
+        "otazka": "Který španělský obránce Realu Madrid dal gól v 93. minutě finále Ligy mistrů 2014?",
+        "odpoved": "Sergio Ramos"
+      },
+      {
+        "otazka": "Který brazilský křídelník hrál za Barcelonu a PSG a je nejdražším přestupem historie?",
+        "odpoved": "Neymar"
+      },
+      {
+        "otazka": "Který argentinský útočník dal slavný gól Manchesteru City v 93. minutě v roce 2012?",
+        "odpoved": "Sergio Agüero"
+      },
+      {
+        "otazka": "Který útočník z Pobřeží slonoviny vyhrál Ligu mistrů s Chelsea v roce 2012?",
+        "odpoved": "Didier Drogba"
+      },
+      {
+        "otazka": "Který kamerunský útočník vyhrál Ligu mistrů s Barcelonou i Interem?",
+        "odpoved": "Samuel Eto'o"
+      },
+      {
+        "otazka": "Který ukrajinský útočník AC Milán získal Zlatý míč v roce 2004?",
+        "odpoved": "Andrij Ševčenko"
+      },
+      {
+        "otazka": "Který brazilský záložník AC Milán získal Zlatý míč v roce 2007?",
+        "odpoved": "Kaká"
+      },
+      {
+        "otazka": "Který brazilský útočník Barcelony dal gól nůžkami proti Valencii?",
+        "odpoved": "Rivaldo"
+      },
+      {
+        "otazka": "Který brazilský útočník vyhrál MS 1994?",
+        "odpoved": "Romário"
+      },
+      {
+        "otazka": "Který francouzský útočník Manchesteru United hrál s vyhrnutým límcem?",
+        "odpoved": "Eric Cantona"
+      },
+      {
+        "otazka": "Který německý útočník je nejlepším střelcem historie mistrovství světa?",
+        "odpoved": "Miroslav Klose"
+      },
+      {
+        "otazka": "Který německý útočník Bayernu byl přezdívaný Bomber?",
+        "odpoved": "Gerd Müller"
+      },
+      {
+        "otazka": "Který německý záložník vyhrál MS 1990 jako kapitán?",
+        "odpoved": "Lothar Matthäus"
+      },
+      {
+        "otazka": "Který německý brankář Bayernu byl přezdívaný Titan?",
+        "odpoved": "Oliver Kahn"
+      },
+      {
+        "otazka": "Který dánský brankář Manchesteru United vyhrál Euro 1992?",
+        "odpoved": "Peter Schmeichel"
+      },
+      {
+        "otazka": "Který sovětský brankář je jediným brankářem se Zlatým míčem?",
+        "odpoved": "Lev Jašin"
+      },
+      {
+        "otazka": "Který anglický útočník byl králem střelců MS 1986?",
+        "odpoved": "Gary Lineker"
+      },
+      {
+        "otazka": "Který anglický útočník je nejlepším střelcem historie Premier League?",
+        "odpoved": "Alan Shearer"
+      },
+      {
+        "otazka": "Který nizozemský útočník hrál za Manchester United a Real Madrid?",
+        "odpoved": "Ruud van Nistelrooy"
+      },
+      {
+        "otazka": "Který nizozemský křídelník Bayernu střílel levačkou po zaseknutí dovnitř?",
+        "odpoved": "Arjen Robben"
+      },
+      {
+        "otazka": "Který francouzský křídelník Bayernu měl jizvu na tváři?",
+        "odpoved": "Franck Ribéry"
+      },
+      {
+        "otazka": "Který německý obránce byl kapitánem mistrů světa 2014?",
+        "odpoved": "Philipp Lahm"
+      },
+      {
+        "otazka": "Který německý záložník hrál za Real Madrid a Arsenal?",
+        "odpoved": "Mesut Özil"
+      },
+      {
+        "otazka": "Který německý útočník Bayernu je známý chytrým pohybem bez míče?",
+        "odpoved": "Thomas Müller"
+      },
+      {
+        "otazka": "Který nizozemský útočník Arsenalu dal slavný gól proti Argentině na MS 1998?",
+        "odpoved": "Dennis Bergkamp"
+      },
+      {
+        "otazka": "Který bulharský útočník Barcelony byl králem střelců MS 1994?",
+        "odpoved": "Hristo Stoičkov"
+      },
+      {
+        "otazka": "Který rumunský záložník byl přezdívaný Maradona z Karpat?",
+        "odpoved": "Gheorghe Hagi"
+      },
+      {
+        "otazka": "Který dánský záložník hrál za Barcelonu i Real Madrid?",
+        "odpoved": "Michael Laudrup"
+      },
+      {
+        "otazka": "Který švédský útočník dal gól nůžkami z dálky proti Anglii?",
+        "odpoved": "Zlatan Ibrahimović"
+      },
+      {
+        "otazka": "Který bosenský útočník hrál za Manchester City a Inter?",
+        "odpoved": "Edin Džeko"
+      },
+      {
+        "otazka": "Který chorvatský záložník hrál za Barcelonu a Sevillu?",
+        "odpoved": "Ivan Rakitić"
+      },
+      {
+        "otazka": "Který argentinský křídelník dal gól ve finále MS 2022?",
+        "odpoved": "Ángel Di María"
+      },
+      {
+        "otazka": "Který argentinský brankář chytil penaltu ve finále MS 2022?",
+        "odpoved": "Emiliano Martínez"
+      },
+      {
+        "otazka": "Který anglický obránce Liverpoolu je známý přesnými centry?",
+        "odpoved": "Trent Alexander-Arnold"
+      },
+      {
+        "otazka": "Který kanadský rychlík hraje za Bayern Mnichov?",
+        "odpoved": "Alphonso Davies"
+      },
+      {
+        "otazka": "Který německý mladík Bayernu kličkuje mezi obránci?",
+        "odpoved": "Jamal Musiala"
+      },
+      {
+        "otazka": "Který německý záložník přestoupil z Leverkusenu do Liverpoolu?",
+        "odpoved": "Florian Wirtz"
+      },
+      {
+        "otazka": "Který anglický záložník Arsenalu přestoupil z West Hamu?",
+        "odpoved": "Declan Rice"
+      },
+      {
+        "otazka": "Který španělský záložník získal Zlatý míč v roce 2024?",
+        "odpoved": "Rodri"
       }
     ]
   },
